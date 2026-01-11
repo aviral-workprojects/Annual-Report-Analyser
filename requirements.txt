@@ -1,0 +1,19 @@
+streamlit==1.40.1
+pandas==2.2.3
+plotly==5.24.1
+python-dotenv==1.0.1
+requests==2.32.3
+
+PyMuPDF==1.23.26  # older wheel, avoids compiling with Visual Studio on Windows[web:54][web:56]
+
+sentence-transformers==3.2.1
+faiss-cpu==1.8.0
+numpy==1.26.4
+
+groq==0.11.0
+transformers==4.46.2
+accelerate==1.1.1
+torch>=2.3.0
+
+charset-normalizer>=3.0.0
+urllib3>=2.0.0
